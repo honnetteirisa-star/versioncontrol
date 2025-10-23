@@ -1,0 +1,40 @@
+body {
+    background-color: #eee;
+    display: grid;
+    place-content: center;
+    height: 100vh;
+
+}
+
+div{
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 4px 8px 4px #ddd;
+    
+}
+
+div > h3 {
+    color: blue;
+    text-align: center;
+    font-size: 35px;
+    font-family: sans-serif;
+}
+ 
+
+    input {
+        display: block;
+        width: 90%;
+        padding: 10px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        border: 1px solid gray;
+    }
+button {
+    color: white;
+    background-color: blue;
+    width: 95%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+}
